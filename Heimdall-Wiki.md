@@ -1,6 +1,6 @@
 C4 Architecture Heimdall (PlantUML)
 <img width="1399" height="1206" alt="image" src="https://github.com/user-attachments/assets/ad7dbabc-4a5b-4e46-b797-d9b2a552a4c1" />`
-`@startuml
+```@startuml
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
 LAYOUT_LEFT_RIGHT()
 
@@ -41,4 +41,5 @@ company_user --> company : "REST API"
 ' === Legend ===
 SHOW_LEGEND()
 
-@enduml`
+@enduml
+```
